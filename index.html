@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Ubaka Frankincense Ifedinma — Percussion Musician & JavaScript Web Developer specializing in Front-End and Node.js." />
+  <title>Ubaka Frankincense Ifedinma | Percussionist & Web Developer</title>
+
+  <!-- Editorial Typography: Cormorant Garamond + Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Modular Stylesheets (loaded in cascade order) -->
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/sections.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <!-- Sticky Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-container">
+      <a href="#hero" class="brand" aria-label="Ubaka Frankincense Ifedinma Home">
+        <span class="brand-monogram">UFI</span>
+        <span class="brand-name">Ubaka Frankincense</span>
+      </a>
+
+      <button
+        class="nav-toggle"
+        id="nav-toggle"
+        type="button"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="nav-menu"
+      >
+        <span class="nav-toggle-line"></span>
+        <span class="nav-toggle-line"></span>
+        <span class="nav-toggle-line"></span>
+      </button>
+
+      <nav class="nav-menu" id="nav-menu" aria-label="Primary navigation">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#work" class="nav-link">Work</a>
+        <a href="#music" class="nav-link">Music</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#contact" class="nav-link nav-cta">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. Hero Section -->
+    <section class="hero section" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <p class="eyebrow">Percussionist &bull; JavaScript Web Developer</p>
+          <h1 class="hero-title">
+            Ubaka Frankincense <span>Ifedinma</span>
+          </h1>
+          <p class="hero-subtitle">
+            Building clean, responsive web applications with HTML, CSS, JavaScript, and Node.js—while bringing precision, rudiments, and African praise grooves to live percussion.
+          </p>
+          <div class="hero-actions">
+            <a href="#work" class="btn btn-primary">View Projects</a>
+            <a href="#contact" class="btn btn-outline">Book / Connect</a>
+          </div>
+        </div>
+
+        <div class="hero-media reveal">
+          <div class="image-frame portrait-frame">
+            <img
+              src="assets/images/profile-main.jpg"
+              alt="Portrait of Ubaka Frankincense Ifedinma"
+              loading="eager"
+              data-fallback="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=900&q=80"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. About Section -->
+    <section class="about section section-alt" id="about">
+      <div class="container about-grid">
+        <div class="about-media reveal">
+          <div class="image-frame editorial-frame">
+            <img
+              src="assets/images/profile-alt.jpg"
+              alt="Ubaka Frankincense Ifedinma performing percussion"
+              loading="lazy"
+              data-fallback="https://images.unsplash.com/photo-1519892300165-cb5542fb47c7?auto=format&fit=crop&w=900&q=80"
+            />
+          </div>
+        </div>
+        <div class="about-content reveal">
+          <p class="eyebrow">About</p>
+          <h2 class="section-title">Where Rhythm Meets Engineering</h2>
+          <p>
+            I approach both music and software with the same discipline: strong fundamentals, clean structure, and attention to timing. Whether locking in a pocket on drums, bongos, and congas or structuring a responsive front-end interface, I care about work that feels natural and dependable.
+          </p>
+          <p>
+            On the web side, I focus on JavaScript across the stack—crafting fast, accessible front-end experiences with vanilla HTML, CSS, and JS, and building back-end logic and APIs with Node.js. On stage and in sessions, I specialize in drum rudiments, African praise grooves, and dynamic live percussion.
+          </p>
+          <div class="about-highlights">
+            <div class="highlight-item">
+              <span class="highlight-label">Web Focus</span>
+              <span class="highlight-value">Front-End &amp; Node.js</span>
+            </div>
+            <div class="highlight-item">
+              <span class="highlight-label">Percussion</span>
+              <span class="highlight-value">Drums, Bongo &amp; Conga</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Projects Section -->
+    <section class="work section" id="work">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <p class="eyebrow">Selected Work</p>
+            <h2 class="section-title">Web Development Projects</h2>
+          </div>
+          <div class="filter-bar" id="project-filters" role="group" aria-label="Filter projects">
+            <button type="button" class="filter-btn active" data-filter="all">All</button>
+            <button type="button" class="filter-btn" data-filter="frontend">Front-End</button>
+            <button type="button" class="filter-btn" data-filter="nodejs">Node.js</button>
+          </div>
+        </div>
+
+        <!-- Populated dynamically from js/data.js by js/projects.js -->
+        <div class="projects-grid" id="projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- 4. Percussion & Music Section -->
+    <section class="music section section-alt" id="music">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <p class="eyebrow">Percussion &amp; Music</p>
+            <h2 class="section-title">Grooves, Rudiments &amp; Live Sessions</h2>
+          </div>
+        </div>
+
+        <div class="music-grid">
+          <div class="music-card reveal">
+            <div class="music-card-image">
+              <img
+                src="https://images.unsplash.com/photo-1575578959733-2bcfc732830a?auto=format&fit=crop&w=900&q=80"
+                alt="Top view of a drumset with microphones"
+                loading="lazy"
+              />
+            </div>
+            <div class="music-card-body">
+              <h3>African Praise Grooves</h3>
+              <p>
+                High-energy, tight rhythmic arrangements rooted in contemporary African praise and worship—built to drive live congregations and band transitions cleanly.
+              </p>
+            </div>
+          </div>
+
+          <div class="music-card reveal">
+            <div class="music-card-image">
+              <img
+                src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=900&q=80"
+                alt="Live percussion performance"
+                loading="lazy"
+              />
+            </div>
+            <div class="music-card-body">
+              <h3>Rudiments &amp; Bongo / Conga</h3>
+              <p>
+                Disciplined stick control, clean accents, and expressive hand-percussion textures tailored for live concerts, church sets, and studio recordings.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="music-socials reveal">
+          <p class="music-socials-text">Watch clips, groove breakdowns, and performance updates:</p>
+          <div class="hero-actions">
+            <a href="https://www.tiktok.com/@franki_cyprian" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+              Watch on TikTok
+            </a>
+            <a href="https://www.facebook.com/share/1CL668gLtH/" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+              Follow on Facebook
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Skills Section -->
+    <section class="skills section" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <p class="eyebrow">Capabilities</p>
+            <h2 class="section-title">Skills &amp; Disciplines</h2>
+          </div>
+        </div>
+
+        <!-- Populated dynamically from js/data.js by js/projects.js -->
+        <div class="skills-grid" id="skills-grid"></div>
+      </div>
+    </section>
+
+    <!-- 6. Contact Section -->
+    <section class="contact section section-alt" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-info reveal">
+          <p class="eyebrow">Get In Touch</p>
+          <h2 class="section-title">Let’s Build or Play Together</h2>
+          <p>
+            Open to front-end &amp; Node.js web projects, live percussion bookings, and session collaborations. Reach out directly or send a quick message using the form.
+          </p>
+
+          <div class="contact-links">
+            <a href="mailto:frankiubaka@gmail.com" class="btn btn-primary">Email</a>
+            <a href="https://wa.me/2347030018805" target="_blank" rel="noopener noreferrer" class="btn btn-outline">WhatsApp</a>
+            <a href="https://www.tiktok.com/@franki_cyprian" target="_blank" rel="noopener noreferrer" class="btn btn-outline">TikTok</a>
+            <a href="https://www.facebook.com/share/1CL668gLtH/" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Facebook</a>
+          </div>
+
+        </div>
+
+        <form class="contact-form reveal" id="contact-form">
+          <div class="form-group">
+            <label for="sender-name">Your Name</label>
+            <input type="text" id="sender-name" name="name" placeholder="e.g. Chidi Okafor" required />
+          </div>
+
+          <div class="form-group">
+            <label for="inquiry-type">Inquiry Type</label>
+            <select id="inquiry-type" name="inquiry">
+              <option value="Web Development Project">Web Development Project</option>
+              <option value="Live Percussion / Booking">Live Percussion / Booking</option>
+              <option value="Collaboration / General">Collaboration / General</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="sender-message">Message</label>
+            <textarea id="sender-message" name="message" rows="4" placeholder="Tell me about your project or event..." required></textarea>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary" data-channel="whatsapp">
+              Send via WhatsApp
+            </button>
+            <button type="button" class="btn btn-outline" id="send-email-btn">
+              Send via Email
+            </button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p>&copy; <span id="current-year"></span> Ubaka Frankincense Ifedinma. All rights reserved.</p>
+      <a href="#hero" class="back-to-top">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Modular JavaScript Entry Point -->
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
