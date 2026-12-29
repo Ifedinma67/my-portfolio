@@ -1,5 +1,9 @@
 # Ubaka Frankincense Ifedinma - Portfolio
 
+## Live Demo
+
+- Portfolio: https://ifedinma67.github.io/my-portfolio/
+
 A responsive portfolio built with semantic HTML, modular CSS, and vanilla JavaScript ES modules. It showcases front-end and Node.js projects alongside live percussion work.
 
 ## Features
